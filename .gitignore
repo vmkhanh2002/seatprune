@@ -1,0 +1,13 @@
+.agents/
+.claude/
+.mcp.json
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+coverage/
+.env
+.env.*
+*.tgz
+*.log

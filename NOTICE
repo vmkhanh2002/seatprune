@@ -1,0 +1,23 @@
+seatprune
+Copyright 2026 vmkhanh2002
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+---
+
+Architectural Acknowledgements (Clean-Room Design):
+All source code in this repository is written from scratch under the Apache-2.0 License.
+Multi-signal activity aggregation and Copilot billing seat lifecycle patterns were
+informed by permissive (MIT) open-source GitHub Actions projects:
+- peter-murray/inactive-users-action (MIT) — multi-signal repository activity aggregation concepts
+- KyMidd/CopilotLicenseNanny (MIT) — Copilot seat last_activity_at / pending_cancellation_date concepts
